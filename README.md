@@ -1,16 +1,28 @@
-## Hi there 👋
+# Ciao, sono RZA-pulciz 👋
 
-<!--
-**RZA-pulciz/RZA-pulciz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Benvenuti nel mio profilo GitHub! Sono un appassionato sviluppatore focalizzato sulla creazione di sistemi distribuiti e soluzioni innovative nel mondo Web3 e oltre.
 
-Here are some ideas to get you started:
+## 🚀 Progetti Principali
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[zdos-v3](https://github.com/RZA-pulciz/zdos-v3)**: ZDOS NEXUS v3.0 - Un sistema operativo distribuito unificato.
+- **[x-zdos](https://github.com/RZA-pulciz/x-zdos)**: Un wallet Ethereum innovativo e portatile.
+- **[HighCoin](https://github.com/RZA-pulciz/HighCoin)**: Esplorazione e sviluppo di tecnologie blockchain.
+
+## 🛠️ Tecnologie & Strumenti
+
+- **Linguaggi**: Python, JavaScript, TypeScript, ZLang
+- **Blockchain**: Ethereum, BridgeChain, Smart Contracts
+- **Cybersecurity**: Analisi di vulnerabilità e strumenti di monitoraggio (Ghost Ops Unit)
+
+## 📊 Statistiche GitHub
+
+![RZA-pulciz's GitHub stats](https://github-readme-stats.vercel.app/api?username=RZA-pulciz&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=RZA-pulciz&layout=compact&theme=radical)
+
+## 📫 Come contattarmi
+
+- Seguimi qui su GitHub per rimanere aggiornato sui miei ultimi esperimenti!
+- Collaboro attivamente con **high-cde** su vari progetti innovativi.
+
+---
+*"Innovazione attraverso la distribuzione."*
